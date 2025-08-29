@@ -1,0 +1,26 @@
+# Ignore sensitive files
+.git-credentials
+
+# Ignore system files
+.DS_Store
+
+# Ignore IDE specific files
+.vscode/
+.idea/
+
+# Ignore environment files
+.env
+*.env
+
+# Ignore cache and logs
+application/cache/*
+application/logs/*
+
+# Ignore uploaded files
+uploads/
+
+# Ignore Composer dependencies
+/vendor/
+
+# Ignore node_modules
+node_modules/
